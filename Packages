@@ -1,0 +1,32 @@
+Package: com.cherry.cherryaudio
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Cherry
+Installed-Size: 172
+Depends: ellekit
+Filename: ./debs/cherryaudio.deb
+Size: 15088
+MD5sum: d92c40de1c2645942629becc14587e14
+SHA1: 89e536204e54e9e409365fb23814fc181fa9a78c
+SHA256: 778b5a2af387d86015992ae200c0fd2ee5c84c98d8a55c9eb043c933027863b6
+Section: Tweaks
+Description: Orqestra : son de l'iPhone dans le dashboard (bouton Ecouter). Capture a la demande du son du telephone, avant le volume : l'iPhone peut rester a 0. Ne fait rien tant que personne n'ecoute. L'installation relance le moteur audio (son coupe environ 1 s). A utiliser avec cherrytouch 1.2.5 et l'agent Orqestra a jour.
+Author: Cherry
+Name: cherryaudio
+
+Package: com.cherry.cherrytouch
+Version: 1.2.5
+Architecture: iphoneos-arm64
+Maintainer: Cherry
+Installed-Size: 212
+Depends: ellekit
+Filename: ./debs/cherrytouch.deb
+Size: 26338
+MD5sum: c60773b5994f6e9c52cd20805833b40e
+SHA1: e25c7477fac0cac85caac9ec63a2d1f3b7e15baa
+SHA256: b507599798b29f209e122442f0b1a3fe52d9b322246857b0bced8e72847373c6
+Section: Tweaks
+Description: Cherry - injection tactile, capture ecran, streaming H.264, lancement d'app, reveil ecran, multitache (App Switcher) et lecture de l'etat audio a la demande (port 8794). 1.2.5: commande volget en LECTURE SEULE (volume medias et sonnerie, categorie active, interrupteur silencieux, sortie audio) pour afficher l'etat du son dans Orqestra ; ne modifie jamais le volume. 1.2.4: bouton Accueil corrige et valide sur iPhone X iOS 16.7.
+Author: Cherry
+Name: cherrytouch
+

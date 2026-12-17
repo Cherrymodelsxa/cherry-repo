@@ -1,0 +1,14 @@
+Origin: Cherry
+Label: Cherry Repo
+Suite: stable
+Version: 1.0
+Codename: cherry
+Architectures: iphoneos-arm64
+Components: main
+Description: Depot Cherry - tweak cherrytouch pour le pilotage a distance
+MD5Sum:
+ 842dfc3c9404fe9f2fb08d75b227b3c1 1549 Packages
+ 3bfe24a830092112d9f4a42e49cbf79c 868 Packages.gz
+SHA256:
+ 5996305d54479b1fa6333cfe16dc7c9e812e32b0ef1fccaf5d7ba29207a295bd 1549 Packages
+ d4fe9cfba7267f455acf4044b5ed60a3066f0e9b5927018d2328e8056c1388ef 868 Packages.gz
