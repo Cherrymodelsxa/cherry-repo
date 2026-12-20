@@ -1,0 +1,14 @@
+Origin: Cherry
+Label: Cherry TEST
+Suite: stable
+Version: 1.0
+Codename: cherry
+Architectures: iphoneos-arm64
+Components: main
+Description: Depot de TEST Orqestra - iPhones de test uniquement
+MD5Sum:
+ b4b0f90c22fb22befcd4f25f75a86176 742 Packages
+ b8559dab73f1b942a30efe6408437aee 512 Packages.gz
+SHA256:
+ 1ca1ce7e2e66b38471acba21cf2f3097fd211c8ba48445c18798510bb011019b 742 Packages
+ c8fa4f83f787363b26e3daa83064148b4ec8fc65c7b78f91ad510c40f0e17ce5 512 Packages.gz

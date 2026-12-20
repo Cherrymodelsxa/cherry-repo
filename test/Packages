@@ -1,0 +1,16 @@
+Package: com.cherry.cherryaudio
+Version: 0.2.2+ci14
+Architecture: iphoneos-arm64
+Maintainer: Cherry
+Installed-Size: 172
+Depends: ellekit
+Filename: ./debs/cherryaudio.deb
+Size: 15108
+MD5sum: 6b7e0aab01fb1efb9a33c48cf017ff36
+SHA1: 10e41c81ed0246f4564142c014ebeff1604dabd4
+SHA256: 63ee92aa68c953b77f9726306fd45b13c7fb1130c6d8fdc64391d450e44d9593
+Section: Tweaks
+Description: TEST INTERNE Orqestra, NE PAS INSTALLER sur les iPhones du parc. Son de l'iPhone vers Orqestra : capture a la demande de la sortie du mixer (mediaserverd), servie sur 127.0.0.1:8796 a l'agent du PC tant qu'il ecoute ; sonde de niveaux. L'installation et la desinstallation relancent mediaserverd (son coupe environ 1 s).
+Author: Cherry
+Name: cherryaudio (TEST INTERNE)
+

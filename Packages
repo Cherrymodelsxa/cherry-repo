@@ -1,0 +1,68 @@
+Package: com.blaxk.cranebulk
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Blaxk <323802181+Cherrymodelsxa@users.noreply.github.com>
+Installed-Size: 252
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.crane
+Filename: ./debs/cranebulk.deb
+Size: 27204
+MD5sum: 79376b6e6a8b26e73f7197bdc084c553
+SHA1: 4ccff2e821cb60ada90ee9895159930eb7aaae03
+SHA256: d30992f402e181f6bd3f7a5225ddd70cde4b8543b6492c0db98b16ce52158f32
+Section: Tweaks
+Homepage: https://github.com/Cherrymodelsxa/cranebulk
+Description: Cree et supprime les conteneurs Crane en masse depuis le menu long-press d'une icone. Choisis un prefixe et une quantite, CraneBulk cree les conteneurs numerotes automatiquement. La suppression groupee conserve toujours le conteneur par defaut.
+Tag: purpose::extension, role::enduser
+Author: Blaxk <323802181+Cherrymodelsxa@users.noreply.github.com>
+Depiction: https://cherrymodelsxa.github.io/cranebulk/depiction.html
+Icon: https://cherrymodelsxa.github.io/cranebulk/icon.png
+Name: CraneBulk
+Sileodepiction: https://cherrymodelsxa.github.io/cranebulk/sileo-depiction.json
+
+Package: com.cherry.cherryaudio
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Cherry
+Installed-Size: 172
+Depends: ellekit
+Filename: ./debs/cherryaudio.deb
+Size: 15088
+MD5sum: d92c40de1c2645942629becc14587e14
+SHA1: 89e536204e54e9e409365fb23814fc181fa9a78c
+SHA256: 778b5a2af387d86015992ae200c0fd2ee5c84c98d8a55c9eb043c933027863b6
+Section: Tweaks
+Description: Orqestra : son de l'iPhone dans le dashboard (bouton Ecouter). Capture a la demande du son du telephone, avant le volume : l'iPhone peut rester a 0. Ne fait rien tant que personne n'ecoute. L'installation relance le moteur audio (son coupe environ 1 s). A utiliser avec cherrytouch 1.2.5 et l'agent Orqestra a jour.
+Author: Cherry
+Name: cherryaudio
+
+Package: com.cherry.cherrytouch
+Version: 1.2.5
+Architecture: iphoneos-arm64
+Maintainer: Cherry
+Installed-Size: 212
+Depends: ellekit
+Filename: ./debs/cherrytouch.deb
+Size: 26338
+MD5sum: c60773b5994f6e9c52cd20805833b40e
+SHA1: e25c7477fac0cac85caac9ec63a2d1f3b7e15baa
+SHA256: b507599798b29f209e122442f0b1a3fe52d9b322246857b0bced8e72847373c6
+Section: Tweaks
+Description: Cherry - injection tactile, capture ecran, streaming H.264, lancement d'app, reveil ecran, multitache (App Switcher) et lecture de l'etat audio a la demande (port 8794). 1.2.5: commande volget en LECTURE SEULE (volume medias et sonnerie, categorie active, interrupteur silencieux, sortie audio) pour afficher l'etat du son dans Orqestra ; ne modifie jamais le volume. 1.2.4: bouton Accueil corrige et valide sur iPhone X iOS 16.7.
+Author: Cherry
+Name: cherrytouch
+
+Package: com.cherry.orqestra-base
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Cherry
+Depends: openssh, com.cherry.cherrytouch (>= 1.2.5), com.cherry.cherryaudio (>= 1.0.0)
+Filename: ./debs/orqestra-base.deb
+Size: 1506
+MD5sum: 5e443bcd64b7eade92a83b4169bd8ac8
+SHA1: 11fcae2584225fb1d65fbdb6b571c45a2aec44e0
+SHA256: 332b95be0175bb82cdeae04b04f83a9e378f469d181dff7feee75acee6f911dd
+Section: System
+Description: Prepare l'iPhone pour Orqestra en une installation : OpenSSH, cherrytouch et cherryaudio. Si le compte root est verrouille (refuse tout mot de passe), lui donne le meme mot de passe que mobile, pour que l'agent Orqestra puisse s'y connecter ; une sauvegarde du fichier des comptes est faite avant. Ne contient aucun mot de passe. CraneBulk s'installe a part : il demande Crane, incompatible avec DoritoX.
+Author: Cherry
+Name: Orqestra (base)
+
